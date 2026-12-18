@@ -1,36 +1,49 @@
-# Explore Pondy
 
-A responsive, single-page tourism website for discovering Puducherry.
+# 🌴 Explore Pondy
 
-## Run locally
+### Discover the beauty of Pondicherry.
 
-1. Extract the ZIP.
-2. Open the `explore-pondy-updated` folder in VS Code.
-3. Open a terminal in that folder.
-4. Run:
+An AI-powered tourism website designed to help visitors explore the beautiful city of Pondicherry, its beaches, heritage, culture, food and attractions.
 
-   ```bash
-   python -m http.server 5500
-   ```
+🌐 **Live Website:** https://explore-pondy.vercel.app/
 
-   On Windows, `py -m http.server 5500` also works.
+## ✨ Features
 
-5. Visit http://localhost:5500
+- 🏖️ Popular destinations and beaches
+- 🏛️ Heritage and cultural attractions
+- ☕ Food and café discovery
+- 🗺️ Destination exploration
+- 🧭 Travel guides and itineraries
+- 📱 Responsive design
 
-## What's included
+## 🛠️ Built With
 
-- `index.html` — complete website (HTML, CSS and JavaScript)
-- `assets/` — supplied photographs matched to their destination cards
+- HTML
+- CSS
+- JavaScript
+- Lovable AI
 
-Other editorial/section photographs remain online image links.
+## 🚀 Run Locally
 
-## Contact
+1. Clone the repository:
 
-The enquiry form opens the visitor's default email app addressed to:
-varshank318@gmail.com
+   `git clone https://github.com/varshan0070/explore-pondy.git`
 
-This is a front-end demo; it does not store submissions on a server.
+2. Open the project folder.
 
-## Destination links
+3. Start a local server:
 
-Each destination card includes a Google Maps search link for its named location.
+   `python -m http.server 5500`
+
+4. Visit `http://localhost:5500`
+
+## 👨‍💻 Developer
+
+**Varshan K.**
+
+- GitHub: https://github.com/varshan0070
+- LinkedIn: https://www.linkedin.com/in/varshan-dev21/
+
+---
+
+⭐ If you like this project, consider giving it a star!
